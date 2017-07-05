@@ -1,19 +1,27 @@
-**Cube Capture 0.2.1**
+**Cube Capture 0.2.4**
 
-Cube Capture 0.2.1 has been released! Install at:
-[The Cube Capture page of HoneyFun](honeyfun.academy/cubecapture.html)
+Cube Capture 0.2.4 has been released! Install [here](honeyfun.academy/cubecapture.html).
 
-Changelog:
-1. First, Cobos have been fully implemented into the game! Feed them a bunch of food
-and they will explode! Then, you can get a teleporter leading to some place,
-or you can get a Cube Key to unlock the "Peppergordos." (will be renamed soon to the
-Pepper Palms)
-2. Also, there now Cube Chests! There are almost five of them, and you can unlock
-them. They give a sufficient reward when opened, so watch out for them!
-3. Magneting things up is much faster now.
 
 ***
 
-Well, guys, have fun playing Cube Capture 0.2.1! The next update will have some terrain
-remodeling, so wait until about halfway through May, 2017!
+
+Changelog:
+
+1. There is a new Sub-Area of the Pepper Palms - the Pueblo! Taking inspiration from ruins, the Pueblo has several mysteries.
+2. There has been a TON of terrain remodeling. It now dosen't look like a bunch of cubes anymore. The Cubes like this because
+they kept mistaking their friends for the terrain.
+3. Save game has been added!!! It will save any resource in a 60-meter radius, so make sure to stay close to your cubes at home 
+when saving. You can save by pressing Esc, and pressing "Save Current Game."
+4. Speaking of home, your home has been remodeled anymore. The youtubers also put a little secret in there...
+5. The Stony Savanna has been removed because it looked horrible.
+6. Cupoos are current useless right now. Just wait till next update.
+7. Cube Chests have been removed temporarily because they weren't working for some reason. :(
+8. Several performance improvements - mainly Saber Cubes. You'll know one when you see one.
+9. Several bug fixes
+10. Much more. Thank you for supporting Cube Capture!
+
+***
+
+Well, guys, see you next update, featuring the Cubitory, charged cupoos, A new Stony Savanna, YouTube Boss Fights, and more!
 Email feedback to me through emailing me at this address: [768555@dpsk12.net](mailto:768555@dpsk12.net)
